@@ -1,1 +1,50 @@
+Section 3 - Host to Host Communication
 
+* OSI Reference Model *
+OSI model is a conceptual framework that helps lay out how computer networking protocols should work with each other.
+
+The OSI reference model is a standard of the International Organisation for Standaradisation (ISO). It is a general-purpose framework that characterises and standardises how computers communicate with one and one another over a network. Its seven-layered apporach to data transmission divides the operations into specific related groups of actions at each layer. A layer serves the layer above it and is served by the layer below it. 
+
+As an example, let's have a PC (Sender) - Switch - PC (Receiver) set up, where sender sends email.
+The sender is going to compose traffic that's going to be sent to the receiver, as it builds up the packers, it will start from the top level and work down to the bottom level.
+
+First, it will create the Layer 7 information, which is the Application Layer. Since it's an email. it will contain information such as the from and the to field, and etc. 
+
+Then, it will encapsulate the Layer 7 information in the Layer 6 information. Layer 6 is the Presentation Layer. Again, it will encapsulate that in the Layer 5, Session Layer information. Those are commonly grouped as the upper layers, and they're more important for application developers rather than network engineers.
+
+So, we've got our upper layer traffic composed, that then gets encapsulated with out Layer 4 header, which is the Transport Layer. Layer 4 is going to be either TCP or UDP, and it will include the port number, such as port 80 if its web traffic, or port 25 for our email example. Again, it will encapsulate with our Layer 3 header. Layer 3 is the Network Layer, it includes important information such a the source and destination IP address. The router is the device that operates Layer 3. The next thing that happens is as we compose our packet, the sender will then encapsulate that information in the Layer 2 header. Layer 2 is the Data Link Layer, and it includes important information such as MAC address if it is being sent over an Ethernet network. The network device that works at Layer 2 is the swithces. Finally, the packet is ready that it can actually tansmitted over the wire. Which is Layer 1, which is the Physical Layer. A network devices which operates Layer 1 was Hubs
+
+* Fundamentals of Networking *
+
+- Switches & Local Area Network
+For endpoint such as PCs, Servers, and Printers to communicate with each other, network switch can be connected with endpoints using ethernet cables. Switch allows connectivity on Local Area Network (LAN)
+
+In a scenario where a laptop which is going to connect over Wireless Network. Then a Wireless Access Point should also be connected to the Switch
+
+Ultimately it builds a Local Area Network, it connects devices in the same local area into one network, like a single office or maybe a University campus.
+
+- Router
+With the set up above, the devices can only communicate with each other, but not with the internet. So, for the connectivivity to the internet, we need an advanced device which is a router. Router can make advanced routing decisions to route traffic between different areas of the network.
+
+Typically, it will have less physical ports, and will support different types of ports so it can connect different types of networks as well.
+
+In between Router and Internet, a firewall can protect LAN from attackers.
+
+Now, a similar network set up is located, one in London and other in Boston. For the both hosts to communicate between each sites, it is possible for them to communicate securely over the internet if it can be set up, however another way of doing it is to set up dedicated connection between two routers in both sites, which is going to give Wide Aree Network (WAN) connection between two different location.
+
+The point of networking is to allow connectivity between different end hosts of the network.
+
+- Network Characteristics
+Topology - How the devices are connected up to each other
+
+Speed - Speed of the network. The higher the speed, the higher the cost.
+
+Cost - Itself a caharacteristic, COST. Influenced by factors such as types of devices, size of a network, types of technologies and etc.
+
+Security - Such as Firewall that was previously mentioned. Security refers to features to prevent attacks.
+
+Availability - Availability is important, typically, we don't want a network to experience single points of failure, so we double up on componenets so that even one point fails, we've got an alternative componenet that will still be up and running. 
+
+Scalability - To design the network in such a way that it's easy for it to grow with compnay without requiring a redesign.
+
+Reliability - To make sure that the network is going to be reliable and continue to work.
